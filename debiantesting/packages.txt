@@ -16,6 +16,8 @@ gfortran
 git
 graphviz-dev
 libblas-dev
+libbvh-dev
+libcdtcpp-dev
 libcfitsio-dev
 libcivetweb-dev
 libcurl4-openssl-dev
