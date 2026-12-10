@@ -3,6 +3,7 @@ binutils
 ca-certificates
 ccache
 civetweb
+clang-tidy
 cmake
 cppzmq-dev
 curl
